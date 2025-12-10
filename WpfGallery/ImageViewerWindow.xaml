@@ -1,0 +1,8 @@
+﻿<Window x:Class="WpfGallery.ImageViewerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Перегляд зображення" Height="600" Width="800">
+    <Grid>
+        <Image Name="FullImageViewer" Stretch="Uniform"/>
+    </Grid>
+</Window>
